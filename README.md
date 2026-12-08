@@ -43,6 +43,10 @@ Applied-AI software engineer in Nice, France, and a runner. On the side I build 
 | [**dada**](https://github.com/alarboulletmarin/dada) · [play](https://dada-kohl.vercel.app) | Ludo / Petits Chevaux online by code, link or QR. 12 boards, up to 4 players or bots. |
 | [**sept-mers**](https://github.com/alarboulletmarin/sept-mers) · [open](https://sept-mers.vercel.app) | Unofficial score keeper for Skull King, to replace the paper sheet at the table. |
 
+## Support
+
+Everything here is free and will stay free. If one of these apps is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/andrealarboulletmarin).
+
 ---
 
 <sub>Most projects are MIT or AGPL-3.0. Built in Nice, between two runs.</sub>
