@@ -30,6 +30,7 @@ Applied-AI software engineer in Nice, France, and a runner. On the side I build 
 
 | Project | What it is |
 |---|---|
+| [**tadose**](https://github.com/alarboulletmarin/tadose) · [try it](https://tadose.app) | See what you drink: the caffeine estimated in your body over the day, and what will be left at bedtime. A published, sourced model. Installable, English and French. |
 | [**aplat**](https://github.com/alarboulletmarin/aplat) · [try it](https://aplat.vercel.app) | Generative wallpapers computed in the browser, exported at your screen's exact resolution. |
 | [**tout-compte-fait**](https://github.com/alarboulletmarin/tout-compte-fait) · [try it](https://toutcomptefait.xyz) | Household finances in French: recurring costs, monthly forecast, sharing bills by income. |
 | [**revoir**](https://github.com/alarboulletmarin/revoir) · [try it](https://revoir-eight.vercel.app) | Plan your reviews with spaced repetition, without storing what you learn. |
